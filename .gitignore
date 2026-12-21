@@ -1,0 +1,25 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+test-results/
+playwright-report/
+.local/
+runtime/
+.dart_tool/
+.flutter-plugins*
+.packages
+build/
+.android/
+.ios/
+*.jks
+*.keystore
+local.properties
+node_modules/
+dist/
